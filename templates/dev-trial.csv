@@ -1,0 +1,13 @@
+case_id,mode,sequence,base_revision,model,minutes_human_including_review,minutes_review_only,minutes_elapsed,passed,wrong_accept,reason,evidence
+D01,A,1,,,,,,,,,
+D01,B,2,,,,,,,,,
+D02,B,1,,,,,,,,,
+D02,A,2,,,,,,,,,
+D03,A,1,,,,,,,,,
+D03,B,2,,,,,,,,,
+D04,B,1,,,,,,,,,
+D04,A,2,,,,,,,,,
+D05,A,1,,,,,,,,,
+D05,B,2,,,,,,,,,
+D06,B,1,,,,,,,,,
+D06,A,2,,,,,,,,,
